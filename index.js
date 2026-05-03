@@ -8,7 +8,7 @@ async function main() {
 
   console.log(options)
   await scaffold(options);
-  // await runPostInstall(options);
+  await runPostInstall(options);
 
   console.log(`\n✨ All done! Your project is ready.\n`);
 }
