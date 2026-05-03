@@ -15,7 +15,8 @@ export async function runPrompts() {
       choices: [
         { name: "React App", value: "react" },
         { name: "React + TypeScript", value: "ts-react" },
-        { name: "Monorepo (Turborepo)", value: "monorepo" }
+        { name: "Monorepo (Turborepo)", value: "monorepo" },
+        { name: "Monorepo (Nx Monorepo)", value: "nx-monorepo" }
       ]
     },
     {
